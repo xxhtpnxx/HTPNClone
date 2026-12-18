@@ -1,0 +1,10 @@
+Package: com.htpn.htpnclone
+Name: HTPNClone
+Version: 1.0.6
+Architecture: iphoneos-arm64
+Description: Nhan ban ung dung (2 icon, chay song song). Can AppSync Unified.
+Maintainer: HTPN
+Author: HTPN
+Section: Utilities
+Depends: firmware (>= 15.0), ldid, ai.akemi.appsyncunified, mobilesubstrate
+Icon: file:///var/jb/Applications/HTPNClone.app/AppIcon60x60@2x.png
